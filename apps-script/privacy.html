@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · NT Apps Script Deployment</title>
+<meta name="description" content="How NT Apps Script Deployment handles Google data when its operator requests a project or deployment action.">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="../style.css">
+<style>
+main.wrap{padding-block:clamp(36px,6vw,72px);overflow-wrap:anywhere}
+h1{text-wrap:balance;font-size:clamp(34px,5.6vw,66px);letter-spacing:-.04em}
+h2{margin-block:12px}a:hover,.links a:hover{text-decoration:underline}
+ul{padding-left:1.2em;color:#b9c8da}li+li{margin-top:14px}code{color:#e8edf5}
+.cards{margin-top:36px}.panel p,.cards p{margin-bottom:0}
+@media(min-width:701px) and (max-width:920px){.cards{gap:12px}.cards article{padding:18px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav aria-label="Main navigation">
+<a class="brand" href="./">NT / Apps Script Deployment</a>
+<div class="links"><a href="./">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></div>
+</nav></div></header>
+<main id="main" class="wrap prose">
+<div class="eyebrow">Updated 29 December 2026</div>
+<h1>Privacy policy</h1>
+<p class="intro">How NT Apps Script Deployment handles Google data when its operator requests a project or deployment action.</p>
+<h2>Access and purpose</h2>
+<p>The application uses the Google Apps Script API to identify projects, review source code, make requested changes and manage releases. Access depends on the connected account’s permissions and can cover more than one project.</p>
+<ul>
+<li><code>script.projects</code> allows project creation, reading and editing. Requests may include project and parent identifiers, titles, author details, timestamps, source files, manifests and version information.</li>
+<li><code>script.deployments</code> allows the application to list, create, update and delete deployments. It may read or send deployment identifiers, version numbers, descriptions, entry points, URLs and access settings.</li>
+</ul>
+<h2>How requests are processed</h2>
+<p>Google hosts the projects and applies authorised changes. Composio manages the connection, stores Google credentials encrypted at rest and passes requests and results between Google and the connected tool. When the operator uses ChatGPT, OpenAI processes the instructions and returned content, which can include code, to assist with the requested work.</p>
+<p>The operator uses Google data only to operate, secure and maintain this application and the selected projects. The operator does not sell that data, use it for advertising or use it to train general-purpose AI models. Use and transfer of Google API data must follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<h2>Storage and retention</h2>
+<p>Projects and versions remain in Google’s services under the account’s controls. The operator may keep private backups and change records in Google Drive for recovery and review until they are removed. Composio’s default execution logs can include request arguments and returned content for up to one year. Chat history and related records depend on the operator’s settings and the provider’s retention rules. See <a href="https://docs.composio.dev/docs/security/data-retention">Composio’s retention details</a> and the <a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a>.</p>
+<h2>Revocation and deletion</h2>
+<p>The operator can revoke the grant in <a href="https://myaccount.google.com/connections">Google Account connections</a> and disconnect the account in Composio. Revocation stops future access through that grant. Earlier changes, copies and logs remain subject to their own controls. To remove records, delete the relevant private files and conversations and use the providers’ deletion procedures for any remaining records.</p>
+<h2>This website and contact</h2>
+<p>These static pages contain no forms, analytics scripts or advertising. GitHub Pages serves the files and may process request information as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. For privacy or deletion requests, use the support address shown on the Google consent screen. Do not send passwords, keys, source files or tokens.</p>
+</main>
+<footer><div class="wrap foot"><span>NT Apps Script Deployment</span><span><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></span></div></footer>
+</body>
+</html>
